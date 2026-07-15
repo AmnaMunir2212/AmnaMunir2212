@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.com/api?type=waving&color=0:0A0E27,50:1B2A4A,100:2D5DA6&height=220&section=header&text=Hi%20There,%20I'm%20Amna%20Munir&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20UI/UX%20Enthusiast%20%7C%20BS%20Software%20Engineering&descAlignY=58&descSize=18" width="100%"/>
+<img width="1534" height="373" alt="Black and White Minimalist Initials Logo (1)" src="https://github.com/user-attachments/assets/2ae931a2-b580-4b6c-90cb-da7833c4d138" />
 
 <br/>
 
@@ -20,7 +20,7 @@
 
 ## About Me
 
-I'm a Software Engineering student at HITEC University Taxila, Pakistan. I spend most of my time on the frontend — turning designs into responsive, functional web pages — and I'm just as comfortable in Figma sketching out a layout as I am writing the CSS to bring it to life.
+I'm a Software Engineering student at HITEC University Taxila, Pakistan. I spend most of my time on the frontend, turning designs into responsive, functional web pages, and I'm just as comfortable in Figma sketching out a layout as I am writing the CSS to bring it to life.
 
 Right now I'm in my 4th semester, which means I'm still early in this journey, but I've already built a handful of real projects across web development, desktop applications, and UI/UX design. My longer-term goal is to grow from frontend-focused work into a full stack developer, so I'm currently putting time into React.js and sharpening my design-to-code workflow.
 
