@@ -97,36 +97,8 @@ A desktop application for organizing patient information and appointments in a m
 ### AI-Based Resume Screening — UI/UX Prototype
 A high-fidelity Figma prototype for an AI-powered resume screening platform, covering wireframes, user flow, and interaction design from first screen to final decision.
 `Figma` — [View Prototype →](https://figma.com/@amnamunir)
-
-<sub>Replace the links above with your actual GitHub repo and Figma URLs once each project is uploaded.</sub>
-
 <br/>
 
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=amnamunir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4C8BF5&icon_color=2D5DA6&text_color=C9D1D9&count_private=true" alt="GitHub Stats" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=amnamunir&theme=tokyonight&hide_border=true&background=0D1117&stroke=4C8BF5&ring=2D5DA6&fire=4C8BF5&currStreakLabel=4C8BF5" alt="GitHub Streak" width="48%"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amnamunir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=4C8BF5&text_color=C9D1D9&langs_count=8" alt="Top Languages" width="48%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amnamunir&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=4C8BF5&line=2D5DA6&point=FFFFFF" alt="Activity Graph" width="48%"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### GitHub Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=amnamunir&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="Trophies"/>
-
-</div>
-
-<br/>
 
 ## Certifications & Learning
 
@@ -174,8 +146,6 @@ A high-fidelity Figma prototype for an AI-powered resume screening platform, cov
 
 </div>
 
-<sub>Replace the Portfolio badge link above with your live portfolio URL once it's ready.</sub>
-
 <br/>
 
 ## A Quote I Build By
@@ -189,8 +159,7 @@ A high-fidelity Figma prototype for an AI-powered resume screening platform, cov
 
 <br/>
 
-<img src="https://capsule-render.com/api?type=waving&color=0:2D5DA6,50:1B2A4A,100:0A0E27&height=120&section=footer" width="100%"/>
-
 <div align="center">
-  <sub>Built with ❤️ by Amna Munir · Rawalpindi, Pakistan</sub>
-</div>
+Thanks for visiting my profile!
+
+Let's build something amazing together 🚀</div>
