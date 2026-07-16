@@ -72,27 +72,27 @@ I'm currently working through React.js and Tailwind CSS to move beyond static si
 
 ### Personal Portfolio Website
 A responsive personal site built to present my skills, projects, and background in one place — includes a project showcase and a working contact section, and adapts cleanly across screen sizes.
-`HTML` · `CSS` · `JavaScript` — [View Repo →](https://github.com/amnamunir/personal-portfolio)
+`HTML` · `CSS` · `JavaScript` — [View Repo →](https://github.com/AmnaMunir2212/personal-portfolio)
 
 ### Photography Website
 A photography showcase site with a clean image gallery and smooth navigation between sections, built to feel like something a real photography studio could use.
-`HTML` · `CSS` · `JavaScript` — [View Repo →](https://github.com/amnamunir/photography-website)
+`HTML` · `CSS` · `JavaScript` — [View Repo →](https://github.com/AmnaMunir2212/photography-website)
 
 ### Smart Resume Ranking System
 A web app for managing and ranking candidate resumes, with resume uploads, an admin dashboard, and a MySQL backend to store and query applicant data.
-`HTML` · `CSS` · `PHP` · `MySQL` · `XAMPP` — [View Repo →](https://github.com/amnamunir/smart-resume-ranking-system)
+`HTML` · `CSS` · `PHP` · `MySQL` · `XAMPP` — [View Repo →](https://github.com/AmnaMunir2212/smart-resume-ranking-system)
 
 ### AI-Based Resume Screening & Shortlisting System
 A Java desktop application that automates resume screening and candidate shortlisting, built with a modular OOP architecture so each part of the pipeline stays independent and easy to extend.
-`Java` · `OOP` · `Software Architecture` — [View Repo →](https://github.com/amnamunir/ai-resume-screening-system)
+`Java` · `OOP` · `Software Architecture` — [View Repo →](https://github.com/AmnaMunir2212/ai-resume-screening-system)
 
 ### Insurance Management System
 A Java desktop application for managing customer records and insurance policies, with a focus on secure, structured data handling.
-`Java` · `OOP` — [View Repo →](https://github.com/amnamunir/insurance-management-system)
+`Java` · `OOP` — [View Repo →](https://github.com/AmnaMunir2212/insurance-management-system)
 
 ### Mental Health Care System
 A desktop application for organizing patient information and appointments in a mental healthcare setting, built to keep records structured and easy to retrieve.
-`Java` · `OOP` — [View Repo →](https://github.com/amnamunir/mental-health-care-system)
+`Java` · `OOP` — [View Repo →](https://github.com/AmnaMunir2212/mental-health-care-system)
 
 ### AI-Based Resume Screening — UI/UX Prototype
 A high-fidelity Figma prototype for an AI-powered resume screening platform, covering wireframes, user flow, and interaction design from first screen to final decision.
