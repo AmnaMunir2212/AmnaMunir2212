@@ -137,7 +137,7 @@ A high-fidelity Figma prototype for an AI-powered resume screening platform, cov
 <a href="mailto:work22122005@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://github.com/amnamunir">
+<a href="https://github.com/AmnaMunir2212">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="#">
