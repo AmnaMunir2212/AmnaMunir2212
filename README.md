@@ -96,7 +96,7 @@ A desktop application for organizing patient information and appointments in a m
 
 ### AI-Based Resume Screening — UI/UX Prototype
 A high-fidelity Figma prototype for an AI-powered resume screening platform, covering wireframes, user flow, and interaction design from first screen to final decision.
-`Figma` — [View Prototype →](https://figma.com/@amnamunir)
+`Figma` — [View Repo →](https://github.com/AmnaMunir2212/AI-Resume-Screening—Prototype)
 <br/>
 
 
