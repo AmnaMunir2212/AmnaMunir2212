@@ -140,7 +140,7 @@ A high-fidelity Figma prototype for an AI-powered resume screening platform, cov
 <a href="https://github.com/AmnaMunir2212">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<a href="#">
+<a href="https://amna-munir-portfolio11.netlify.app/">
   <img src="https://img.shields.io/badge/Portfolio-2D5DA6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
