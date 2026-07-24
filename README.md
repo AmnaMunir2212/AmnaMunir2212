@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1534" height="373" alt="Black and White Minimalist Initials Logo (1)" src="https://github.com/user-attachments/assets/2ae931a2-b580-4b6c-90cb-da7833c4d138" />
+<img width="934" height="200" alt="Black and White Minimalist Initials Logo (1)" src="https://github.com/user-attachments/assets/2ae931a2-b580-4b6c-90cb-da7833c4d138" />
 
 <br/>
 
